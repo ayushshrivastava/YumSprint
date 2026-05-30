@@ -245,8 +245,6 @@ Run all Microservices
 ![Order DB](./image/order-status.png)
 
 
-## I am working on rest of the services (like DELIVERY SERVICE, PAYMENT SYSTEM) and will add ASAP.
-
 ---
 
 ## THANK YOU
